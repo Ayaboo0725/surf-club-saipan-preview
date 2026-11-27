@@ -1,0 +1,4 @@
+# Concept preview: not for search engines.
+# At launch, replace with "Allow: /" and add the sitemap line for the real domain.
+User-agent: *
+Disallow: /
